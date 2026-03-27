@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "playerName": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "image": "https://i.ibb.co.com/cSymBB7j/sakib-al-hassan.webp",
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Slow left-arm orthodox",
+    "price": 50000000,
+    "isAvailable": true,
+    "buttonStyle": "All-rounder"
+  },
+  {
+    "id": 2,
+    "playerName": "Virat Kohli",
+    "country": "India",
+    "image": "https://i.ibb.co.com/spcC0BcW/virat.avif",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 800,
+    "isAvailable": true,
+    "buttonStyle": "All-rounder"
+  },
+  {
+    "id": 3,
+    "playerName": "Joe Root",
+    "country": "England",
+    "image": "https://i.ibb.co.com/VG2mvKk/jone.jpg",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "price": 650,
+    "isAvailable": false,
+    "buttonStyle": "boller"
+  },
+  {
+    "id": 4,
+    "playerName": "Kane Williamson",
+    "country": "New Zealand",
+    "image": "https://i.ibb.co.com/ynG7Fbrx/man.jpg",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "price": 700,
+    "isAvailable": true,
+    "buttonStyle": "batter"
+  },
+  {
+    "id": 5,
+    "playerName": "Babar Azam",
+    "country": "Pakistan",
+    "image": "https://i.ibb.co.com/s8qTF87/babar-ajam.png",
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "price": 750,
+    "isAvailable": true,
+    "buttonStyle": "All-rounder"
+  }
+]
